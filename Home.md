@@ -6,8 +6,8 @@ Welcome to the Kidney-Slide-seq wiki!
 1. Example_Segmentation_and_quantification_pipeline.cpproj- this is code for HCR segmentation and quantification analysis from Haiqi Chen <haiqi@broadinstitute.org>.
 
 ## Cell type classification
-1. seurat_transfer_celltype_labels.R - Seurat label transfer method for cell type classification
-2. NMFreg.py - NMFreg cell type classification method
+2. seurat_transfer_celltype_labels.R - Seurat label transfer method for cell type classification
+3. NMFreg.py - NMFreg cell type classification method
 
 ## Spatial segmentation
 4. spatial_outlier_identification.ipynb - removes beads outside of array area

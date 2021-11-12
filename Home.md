@@ -22,16 +22,18 @@
 
 ### Cell type-level analyses
 11. Trem2_nn_analysis.py - computes Trem2/Lyve1+ macrophage cell type neighbor frequencies
-12. glom_gc_distances.py - computes distances between GC and glomerular structure centers
-13. cell_type_pct_analysis.py - computes cell type percentages in medulla/cortex regions of arrays
+12. generalized_celltype_neighbor_analysis.ipynb - computes cell type neighbor frequencies with any specified cell type/section
+13. celltype_neighbor_statistics - computes statistics comparing neighbor frequencies between specified groups
+14. glom_gc_distances.py - computes distances between GC and glomerular structure centers
+15. cell_type_pct_analysis.py - computes cell type percentages in medulla/cortex regions of arrays
 
 ### Transcriptomic preprocessing
-14. seurat_preprocessing.R - creates Seurat objects for each array with raw and normalized gene expression data
+16. seurat_preprocessing.R - creates Seurat objects for each array with raw and normalized gene expression data
 17. find_batch_markers.R - finds batch DE genes
-15. sctransform_for_clustering.R - sctransform of all consistently variable genes across disease and healthy arrays
-16. sctransform_upr_genes.R - sctransform of UPR genes in WT and UMOD-KI arrays
-18. agg_struct_cts.py - averages gene expression profiles of cell type structures
+18. sctransform_for_clustering.R - sctransform of all consistently variable genes across disease and healthy arrays
+19. sctransform_upr_genes.R - sctransform of UPR genes in WT and UMOD-KI arrays
+20. agg_struct_cts.py - averages gene expression profiles of cell type structures
 
 ### Transcriptomic analyses
-19. disease_state_clustering_de.py - clustering and DE analysis of disease vs. healthy cell types
-20. upr_pathway_de_analysis.py - clustering and DE analysis of UPR genes
+20. disease_state_clustering_de.py - clustering and DE analysis of disease vs. healthy cell types
+21. upr_pathway_de_analysis.py - clustering and DE analysis of UPR genes
